@@ -1,0 +1,120 @@
+:root { --wa-green: #00a884; --wa-bg: #f0f2f5; --wa-header: #ededed; --wa-sent: #dcf8c6; --wa-chat-bg: #e5ddd5; }
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+.whatsapp-main { display: flex; height: 100vh; width: 100vw; background: var(--wa-bg); overflow: hidden; }
+
+
+.sidebar { width: 30%; min-width: 350px; background: white; border-right: 1px solid #ddd; display: flex; flex-direction: column; }
+.sidebar-header { padding: 15px; background: var(--wa-header); display: flex; justify-content: space-between; align-items: center; }
+.nav-tabs { display: flex; background: var(--wa-green); }
+.nav-tabs button { flex: 1; padding: 15px; border: none; background: none; color: white; cursor: pointer; font-weight: bold; }
+.nav-tabs button.active { border-bottom: 4px solid white; }
+.user-list { flex: 1; overflow-y: auto; }
+.user-item { display: flex; padding: 15px; border-bottom: 1px solid #eee; cursor: pointer; align-items: center; position: relative; }
+.active-chat { background: #f0f2f5 !important; }
+
+
+.call-item { display: flex; align-items: center; padding: 15px 20px; border-bottom: 1px solid #f2f2f2; }
+.user-avatar-call { width: 40px; height: 40px; background: #e7fce3; color: #00a884; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 15px; }
+
+
+.chat-window { width: 70%; display: flex; flex-direction: column; background: var(--wa-chat-bg); }
+.chat-header { padding: 10px 20px; background: var(--wa-header); display: flex; align-items: center; height: 60px; }
+.messages-area { flex: 1; padding: 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; background-image: url('https://user-images.githubusercontent.com/15075759/28719144-86dc0f70-73b1-11e7-911d-60d70fcded21.png'); }
+.msg { max-width: 60%; padding: 8px 12px; border-radius: 8px; position: relative; font-size: 14.5px; box-shadow: 0 1px 1px rgba(0,0,0,0.1); }
+.sent { align-self: flex-end; background: var(--wa-sent); }
+.received { align-self: flex-start; background: white; }
+.time { font-size: 10px; color: #888; margin-left: 8px; }
+.del-icon { margin-left: 10px; cursor: pointer; color: #ff4b4b; visibility: hidden; }
+.msg:hover .del-icon { visibility: visible; }
+
+
+.block-btn-call, .unblock-btn-call { padding: 6px 15px; border-radius: 20px; border: none; cursor: pointer; font-weight: bold; font-size: 12px; }
+.block-btn-call { background: #ff4b4b; color: white; }
+.unblock-btn-call { background: var(--wa-green); color: white; }
+.block-warning { align-self: center; background: #fff3cd; padding: 8px 20px; border-radius: 10px; margin-top: 10px; font-size: 12px; }
+
+
+.modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); display: flex; justify-content: center; align-items: center; z-index: 1000; }
+.profile-modal { background: white; padding: 25px; border-radius: 10px; width: 350px; text-align: center; }
+.modal-input { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 5px; }
+.add-confirm-btn { width: 100%; background: var(--wa-green); color: white; border: none; padding: 10px; border-radius: 5px; cursor: pointer; }
+.cancel-btn { width: 100%; background: #eee; border: none; padding: 10px; border-radius: 5px; margin-top: 5px; cursor: pointer; }
+
+.input-area { padding: 10px 20px; background: #f0f2f5; display: flex; gap: 10px; }
+.input-area input { flex: 1; padding: 12px; border-radius: 25px; border: none; outline: none; }
+.send-btn { background: none; border: none; font-size: 22px; cursor: pointer; }
+
+.block-btn {
+  background-color: #ff4b4b;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.block-btn:hover {
+  background-color: #d93636;
+}
+
+
+.input-area input:disabled {
+  background-color: #e5e5e5;
+  color: #777;
+  cursor: not-allowed;
+}
+
+.send-btn:disabled {
+  color: gray;
+  cursor: not-allowed;
+}
+
+
+
+.sidebar {
+  width: 35%;
+  min-width: 400px;
+}
+
+.chat-window {
+  width: 65%;
+}
+
+.user-item h4 {
+  font-size: 16px;
+}
+
+.user-item p {
+  font-size: 13px;
+}
+
+.chat-header b {
+  font-size: 18px;
+}
+
+.msg {
+  font-size: 16px;
+  max-width: 70%;
+}
+
+.input-area input {
+  font-size: 16px;
+  padding: 15px;
+}
+
+.send-btn {
+  font-size: 26px;
+}
+
+.sidebar-header {
+  padding: 18px;
+  font-size: 18px;
+}
+
+.nav-tabs button {
+  font-size: 15px;
+}
